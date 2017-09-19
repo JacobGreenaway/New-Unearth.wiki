@@ -1,4 +1,4 @@
-#Operation
+# Operation
 * How to turn on and start the system
 * Controls and explanation of modes
 
